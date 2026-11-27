@@ -1,1 +1,19 @@
-There was an error when authenticating against the external identity provider: User couldn't authenticate against external identity provider. BTP shadow user not found for user provided by external identity provider. Pre-create the user or enable shadow user creation in your BTP subaccount.
+Hi,
+
+My S-user is due to expire soon, and I would like to request an extension of its validity.
+
+In addition, I am currently unable to approve transports in ActiveControl due to the following authentication error:
+
+“BTP shadow user not found for user provided by external identity provider.”
+
+I have already verified that my S-user is correctly linked to my SAP Universal ID and that I can successfully access SAP for Me.
+
+Could you please arrange the following:
+
+- Extend the validity of my existing S-user.
+- Verify my user assignment in the relevant BTP subaccount.
+- Check whether the required ActiveControl approval authorizations are assigned.
+
+It would be appreciated if both issues could be resolved together.
+
+Thanks!
