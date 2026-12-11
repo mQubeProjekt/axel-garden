@@ -1,0 +1,23 @@
+﻿23.11.2026;;;202611
+24.11.2026;EnviDataReview // Align Lida reg. Budget // Align Michael reg. Value2Value ;5;202612
+25.11.2026;Stand-Up // Align Alice reg. GIT-Workshop // Drafting an agenda for the upcoming GIT-workshop;4;202612
+26.11.2026;Agenda GIT-workshop  // enviDataReview // Setting-up apply-mapping;5;202612
+27.11.2026;Align Alice // Apply-mapping GoLive // Research on  GIT version control system;4;202612
+;;;
+30.11.2026;Stand-Up // Check Performance Prod vs. QA // Meet lydia // ;4;202612
+01.12.2026;enviDataReview // Bug 1053965: Problems during GoLive // Align Michael reg. SpecRefMapping;5;202612
+02.12.2026;Stand-Up //  Compare results Identifiers // Align Klaus reg. RefSubIDMapping // enviDataReview;5;202612
+03.12.2026;Align Alice reg. Missing VAIs // Create Indexes to increase performance // Integrate indexes in rules;5;202612
+04.12.2026;Analyze Performance Problems // Align Alice reg. Performance // Report Runtime Rules;4;202612
+;;;
+07.12.2026;Stand-Up // Align Michael reg. Performance // Meet Lydia // Align Klaus reg. mapSpecRef --> Review;5;202612
+08.12.2026;Meet Thomas M. reg. New Log-Writing // enviDataReview // Prepare New Log-Writing: Field-Definition;5;202612
+09.12.2026;Stand-Up // enviDataRulesDB_V3-draft // Align Alice reg. New WriteLog;6;202612
+10.12.2026;Implement New WriteLog // enviDataReview;4;202612
+11.12.2026;Create Test-DB for Thomas M. // Align Thomas M. // Fix requirements Thomas;4;202612
+;;;
+14.12.2026;Stand-Up // End2End-Test with Thomas // weekly mit Lydia // Bug-fixing End2End;5;202612
+15.12.2026;enviDataReview // Maintaining next ruleSet with new WriteLog // Testing next RuleSet;4,5;202612
+16.12.2026;Stand-Up // Continue exchanging old with new Logging // Draft for GIT-integration new Log;4,5;202612
+17.12.2026;Process setup Git-Integraiton new Log // enviDataReview // Test DB-tool with Michael;4,5;202612
+18.12.2026;Integrate requirements of Michael in DB-tool // Update next RuleSet with new Log;4,5;202612
