@@ -14,3 +14,7 @@ SELECT
 FROM T010 a
 FULL OUTER JOIN T010_Import n
     ON a.T010ID = n.T010ID;
+
+
+https://www.youtube.com/@ct3003
+
